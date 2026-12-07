@@ -1,2 +1,4 @@
 # Trade-sphere.
 Stock Marketing is a beginner-friendly paper trading application that helps users learn stock market basics, practise buying and selling with virtual money, calculate profit and loss, understand charts, and develop trading knowledge and risk management skills without using real money.
+
+Trade Sphere is a beginner-friendly stock market learning and paper trading platform that helps users understand stock markets, candlestick patterns, buying and selling, profit and loss calculations, and risk management through virtual money. It provides a safe environment to learn, practice, analyse, and improve trading knowledge without risking real money.
